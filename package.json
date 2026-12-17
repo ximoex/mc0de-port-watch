@@ -1,0 +1,40 @@
+{
+  "name": "mc0de-port-watch",
+  "version": "1.0.0",
+  "description": "Check local TCP listeners on the loopback interface only.",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-port-watch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-port-watch/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "mc0de-port-watch.cjs",
+  "bin": {
+    "mc0de-port-watch": "./mc0de-port-watch.cjs"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "files": [
+    "mc0de-port-watch.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "port-watch",
+    "port",
+    "watch"
+  ]
+}
